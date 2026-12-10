@@ -1,0 +1,1049 @@
+{
+  "spec": {
+    "units": "mm",
+    "instrument": "样板长度实测签单（解析曲线模型，等价于三坐标/CMM 采样签核）",
+    "lengthResolution": 0.01,
+    "perimeterTolerancePct": 0.08,
+    "areaTolerancePct": 0.1,
+    "areaReference": "运行时自适应 Simpson 高精度积分（eps=1e-13），独立于解析公式",
+    "generatedAt": "2026-12-10T23:08:27.342Z"
+  },
+  "pieces": [
+    {
+      "id": "p01",
+      "name": "01 整圆样板 R60",
+      "segmentCount": 4,
+      "closureError": 1.469576158976824e-14,
+      "bounds": {
+        "minX": -60,
+        "minY": -60,
+        "maxX": 60,
+        "maxY": 60,
+        "width": 120,
+        "height": 120
+      },
+      "certifiedPerimeter": 376.99,
+      "nativePerimeter": 376.99111843077515,
+      "certifiedSegmentLengths": [
+        {
+          "index": 0,
+          "type": "arc",
+          "certifiedLength": 94.25,
+          "nativeLength": 94.24777960769379,
+          "radius": 60,
+          "sweepDeg": 90
+        },
+        {
+          "index": 1,
+          "type": "arc",
+          "certifiedLength": 94.25,
+          "nativeLength": 94.24777960769379,
+          "radius": 60,
+          "sweepDeg": 90
+        },
+        {
+          "index": 2,
+          "type": "arc",
+          "certifiedLength": 94.25,
+          "nativeLength": 94.24777960769379,
+          "radius": 60,
+          "sweepDeg": 90
+        },
+        {
+          "index": 3,
+          "type": "arc",
+          "certifiedLength": 94.25,
+          "nativeLength": 94.24777960769379,
+          "radius": 60,
+          "sweepDeg": 90
+        }
+      ],
+      "nativeArea": 11309.733552923255
+    },
+    {
+      "id": "p02",
+      "name": "02 扇形样板 R80/90°",
+      "segmentCount": 3,
+      "closureError": 0,
+      "bounds": {
+        "minX": 0,
+        "minY": 0,
+        "maxX": 80,
+        "maxY": 80,
+        "width": 80,
+        "height": 80
+      },
+      "certifiedPerimeter": 285.66,
+      "nativePerimeter": 285.66370614359175,
+      "certifiedSegmentLengths": [
+        {
+          "index": 0,
+          "type": "line",
+          "certifiedLength": 80,
+          "nativeLength": 80,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 1,
+          "type": "arc",
+          "certifiedLength": 125.66,
+          "nativeLength": 125.66370614359172,
+          "radius": 80,
+          "sweepDeg": 90
+        },
+        {
+          "index": 2,
+          "type": "line",
+          "certifiedLength": 80,
+          "nativeLength": 80,
+          "radius": null,
+          "sweepDeg": null
+        }
+      ],
+      "nativeArea": 5026.548245743669
+    },
+    {
+      "id": "p03",
+      "name": "03 半圆样板 R55",
+      "segmentCount": 2,
+      "closureError": 0,
+      "bounds": {
+        "minX": -55,
+        "minY": 0,
+        "maxX": 55,
+        "maxY": 55,
+        "width": 110,
+        "height": 55
+      },
+      "certifiedPerimeter": 282.79,
+      "nativePerimeter": 282.7875959474386,
+      "certifiedSegmentLengths": [
+        {
+          "index": 0,
+          "type": "line",
+          "certifiedLength": 110,
+          "nativeLength": 110,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 1,
+          "type": "arc",
+          "certifiedLength": 172.79,
+          "nativeLength": 172.78759594743863,
+          "radius": 55,
+          "sweepDeg": 180
+        }
+      ],
+      "nativeArea": 4751.6588885545625
+    },
+    {
+      "id": "p04",
+      "name": "04 圆角矩形 160×100 R18",
+      "segmentCount": 8,
+      "closureError": 0,
+      "bounds": {
+        "minX": -80,
+        "minY": -50,
+        "maxX": 80,
+        "maxY": 50,
+        "width": 160,
+        "height": 100
+      },
+      "certifiedPerimeter": 489.1,
+      "nativePerimeter": 489.09733552923257,
+      "certifiedSegmentLengths": [
+        {
+          "index": 0,
+          "type": "line",
+          "certifiedLength": 124,
+          "nativeLength": 124,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 1,
+          "type": "arc",
+          "certifiedLength": 28.27,
+          "nativeLength": 28.274333882308138,
+          "radius": 18,
+          "sweepDeg": 90
+        },
+        {
+          "index": 2,
+          "type": "line",
+          "certifiedLength": 64,
+          "nativeLength": 64,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 3,
+          "type": "arc",
+          "certifiedLength": 28.27,
+          "nativeLength": 28.274333882308138,
+          "radius": 18,
+          "sweepDeg": 90
+        },
+        {
+          "index": 4,
+          "type": "line",
+          "certifiedLength": 124,
+          "nativeLength": 124,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 5,
+          "type": "arc",
+          "certifiedLength": 28.27,
+          "nativeLength": 28.274333882308138,
+          "radius": 18,
+          "sweepDeg": 90
+        },
+        {
+          "index": 6,
+          "type": "line",
+          "certifiedLength": 64,
+          "nativeLength": 64,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 7,
+          "type": "arc",
+          "certifiedLength": 28.27,
+          "nativeLength": 28.274333882308138,
+          "radius": 18,
+          "sweepDeg": 90
+        }
+      ],
+      "nativeArea": 15721.876019763093
+    },
+    {
+      "id": "p05",
+      "name": "05 四心椭圆样板 180×104",
+      "segmentCount": 8,
+      "closureError": 0,
+      "bounds": {
+        "minX": -90,
+        "minY": -52,
+        "maxX": 90,
+        "maxY": 52,
+        "width": 180,
+        "height": 104
+      },
+      "certifiedPerimeter": 1275.49,
+      "nativePerimeter": 1275.486617357456,
+      "certifiedSegmentLengths": [
+        {
+          "index": 0,
+          "type": "arc",
+          "certifiedLength": 163.36,
+          "nativeLength": 163.36281798666926,
+          "radius": 52,
+          "sweepDeg": 180
+        },
+        {
+          "index": 1,
+          "type": "arc",
+          "certifiedLength": 65.97,
+          "nativeLength": 65.97344572538566,
+          "radius": 14,
+          "sweepDeg": 270
+        },
+        {
+          "index": 2,
+          "type": "arc",
+          "certifiedLength": 245.04,
+          "nativeLength": 245.04422698000386,
+          "radius": 52,
+          "sweepDeg": 270
+        },
+        {
+          "index": 3,
+          "type": "arc",
+          "certifiedLength": 163.36,
+          "nativeLength": 163.36281798666926,
+          "radius": 52,
+          "sweepDeg": 180
+        },
+        {
+          "index": 4,
+          "type": "arc",
+          "certifiedLength": 163.36,
+          "nativeLength": 163.36281798666926,
+          "radius": 52,
+          "sweepDeg": 180
+        },
+        {
+          "index": 5,
+          "type": "arc",
+          "certifiedLength": 65.97,
+          "nativeLength": 65.97344572538566,
+          "radius": 14,
+          "sweepDeg": 270
+        },
+        {
+          "index": 6,
+          "type": "arc",
+          "certifiedLength": 245.04,
+          "nativeLength": 245.04422698000386,
+          "radius": 52,
+          "sweepDeg": 270
+        },
+        {
+          "index": 7,
+          "type": "arc",
+          "certifiedLength": 163.36,
+          "nativeLength": 163.36281798666926,
+          "radius": 52,
+          "sweepDeg": 180
+        }
+      ],
+      "nativeArea": 30655.6611137292
+    },
+    {
+      "id": "p06",
+      "name": "06 双凸镜片样板 R95",
+      "segmentCount": 2,
+      "closureError": 0,
+      "bounds": {
+        "minX": -60,
+        "minY": -21.345400686718804,
+        "maxX": 60,
+        "maxY": 21.345400686718804,
+        "width": 120,
+        "height": 42.69080137343761
+      },
+      "certifiedPerimeter": 259.76,
+      "nativePerimeter": 259.7634624855284,
+      "certifiedSegmentLengths": [
+        {
+          "index": 0,
+          "type": "arc",
+          "certifiedLength": 129.88,
+          "nativeLength": 129.8817312427642,
+          "radius": 94.99999999999999,
+          "sweepDeg": 78.33342143224036
+        },
+        {
+          "index": 1,
+          "type": "arc",
+          "certifiedLength": 129.88,
+          "nativeLength": 129.8817312427642,
+          "radius": 94.99999999999999,
+          "sweepDeg": 78.33342143224036
+        }
+      ],
+      "nativeArea": 3500.2125504688593
+    },
+    {
+      "id": "p07",
+      "name": "07 月牙凹弧样板（窄凹口）",
+      "segmentCount": 2,
+      "closureError": 0,
+      "bounds": {
+        "minX": -45,
+        "minY": -19.350263775727754,
+        "maxX": 45,
+        "maxY": 0,
+        "width": 90,
+        "height": 19.350263775727754
+      },
+      "certifiedPerimeter": 196.3,
+      "nativePerimeter": 196.29857197576035,
+      "certifiedSegmentLengths": [
+        {
+          "index": 0,
+          "type": "arc",
+          "certifiedLength": 95.59,
+          "nativeLength": 95.58502666325602,
+          "radius": 80,
+          "sweepDeg": 68.45773265562515
+        },
+        {
+          "index": 1,
+          "type": "arc",
+          "certifiedLength": 100.71,
+          "nativeLength": 100.71354531250434,
+          "radius": 62,
+          "sweepDeg": -93.07195300332378
+        }
+      ],
+      "nativeArea": 355.9509330128076
+    },
+    {
+      "id": "p08",
+      "name": "08 钥匙孔缺口样板（深窄凹口）",
+      "segmentCount": 5,
+      "closureError": 0,
+      "bounds": {
+        "minX": -50,
+        "minY": -50,
+        "maxX": 50,
+        "maxY": 50,
+        "width": 100,
+        "height": 100
+      },
+      "certifiedPerimeter": 333.47,
+      "nativePerimeter": 333.47343065320894,
+      "certifiedSegmentLengths": [
+        {
+          "index": 0,
+          "type": "arc",
+          "certifiedLength": 235.62,
+          "nativeLength": 235.61944901923448,
+          "radius": 50,
+          "sweepDeg": 270
+        },
+        {
+          "index": 1,
+          "type": "line",
+          "certifiedLength": 40,
+          "nativeLength": 40,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 2,
+          "type": "line",
+          "certifiedLength": 10,
+          "nativeLength": 10,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 3,
+          "type": "arc",
+          "certifiedLength": 7.85,
+          "nativeLength": 7.853981633974483,
+          "radius": 10,
+          "sweepDeg": 45
+        },
+        {
+          "index": 4,
+          "type": "line",
+          "certifiedLength": 40,
+          "nativeLength": 40,
+          "radius": null,
+          "sweepDeg": null
+        }
+      ],
+      "nativeArea": 5965.111472710061
+    },
+    {
+      "id": "p09",
+      "name": "09 齿轮坯样板 12 齿",
+      "segmentCount": 48,
+      "closureError": 1.518562030942718e-14,
+      "bounds": {
+        "minX": -62,
+        "minY": -62,
+        "maxX": 62,
+        "maxY": 62,
+        "width": 124,
+        "height": 124
+      },
+      "certifiedPerimeter": 551.4,
+      "nativePerimeter": 551.3981995706724,
+      "certifiedSegmentLengths": [
+        {
+          "index": 0,
+          "type": "arc",
+          "certifiedLength": 12.99,
+          "nativeLength": 12.98524963483783,
+          "radius": 62,
+          "sweepDeg": 12.000000000000018
+        },
+        {
+          "index": 1,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 2,
+          "type": "arc",
+          "certifiedLength": 16.96,
+          "nativeLength": 16.964600329384883,
+          "radius": 54,
+          "sweepDeg": 18
+        },
+        {
+          "index": 3,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8.000000000000005,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 4,
+          "type": "arc",
+          "certifiedLength": 12.99,
+          "nativeLength": 12.985249634837832,
+          "radius": 62.00000000000001,
+          "sweepDeg": 12.000000000000018
+        },
+        {
+          "index": 5,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 7.999999999999999,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 6,
+          "type": "arc",
+          "certifiedLength": 16.96,
+          "nativeLength": 16.96460032938488,
+          "radius": 53.99999999999999,
+          "sweepDeg": 18
+        },
+        {
+          "index": 7,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8.000000000000005,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 8,
+          "type": "arc",
+          "certifiedLength": 12.99,
+          "nativeLength": 12.985249634837832,
+          "radius": 62.00000000000001,
+          "sweepDeg": 12.000000000000018
+        },
+        {
+          "index": 9,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 10,
+          "type": "arc",
+          "certifiedLength": 16.96,
+          "nativeLength": 16.96460032938488,
+          "radius": 53.99999999999999,
+          "sweepDeg": 18
+        },
+        {
+          "index": 11,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 12,
+          "type": "arc",
+          "certifiedLength": 12.99,
+          "nativeLength": 12.98524963483783,
+          "radius": 62,
+          "sweepDeg": 12.000000000000018
+        },
+        {
+          "index": 13,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 14,
+          "type": "arc",
+          "certifiedLength": 16.96,
+          "nativeLength": 16.964600329384883,
+          "radius": 54,
+          "sweepDeg": 18
+        },
+        {
+          "index": 15,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8.000000000000002,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 16,
+          "type": "arc",
+          "certifiedLength": 12.99,
+          "nativeLength": 12.985249634837777,
+          "radius": 62.00000000000001,
+          "sweepDeg": 11.999999999999966
+        },
+        {
+          "index": 17,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 7.999999999999999,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 18,
+          "type": "arc",
+          "certifiedLength": 16.96,
+          "nativeLength": 16.964600329384883,
+          "radius": 54,
+          "sweepDeg": 18
+        },
+        {
+          "index": 19,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 20,
+          "type": "arc",
+          "certifiedLength": 12.99,
+          "nativeLength": 12.985249634837775,
+          "radius": 62,
+          "sweepDeg": 11.999999999999966
+        },
+        {
+          "index": 21,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8.000000000000002,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 22,
+          "type": "arc",
+          "certifiedLength": 16.96,
+          "nativeLength": 16.964600329384883,
+          "radius": 54,
+          "sweepDeg": 18
+        },
+        {
+          "index": 23,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 24,
+          "type": "arc",
+          "certifiedLength": 12.99,
+          "nativeLength": 12.985249634837775,
+          "radius": 62,
+          "sweepDeg": 11.999999999999966
+        },
+        {
+          "index": 25,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 26,
+          "type": "arc",
+          "certifiedLength": 16.96,
+          "nativeLength": 16.964600329384883,
+          "radius": 54,
+          "sweepDeg": 18
+        },
+        {
+          "index": 27,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8.000000000000002,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 28,
+          "type": "arc",
+          "certifiedLength": 12.99,
+          "nativeLength": 12.98524963483783,
+          "radius": 62,
+          "sweepDeg": 12.000000000000018
+        },
+        {
+          "index": 29,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 7.999999999999999,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 30,
+          "type": "arc",
+          "certifiedLength": 16.96,
+          "nativeLength": 16.964600329384883,
+          "radius": 54,
+          "sweepDeg": 18
+        },
+        {
+          "index": 31,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 32,
+          "type": "arc",
+          "certifiedLength": 12.99,
+          "nativeLength": 12.98524963483783,
+          "radius": 62,
+          "sweepDeg": 12.000000000000018
+        },
+        {
+          "index": 33,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 34,
+          "type": "arc",
+          "certifiedLength": 16.96,
+          "nativeLength": 16.96460032938488,
+          "radius": 53.99999999999999,
+          "sweepDeg": 18
+        },
+        {
+          "index": 35,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 36,
+          "type": "arc",
+          "certifiedLength": 12.99,
+          "nativeLength": 12.98524963483783,
+          "radius": 62,
+          "sweepDeg": 12.000000000000018
+        },
+        {
+          "index": 37,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 38,
+          "type": "arc",
+          "certifiedLength": 16.96,
+          "nativeLength": 16.96460032938488,
+          "radius": 53.99999999999999,
+          "sweepDeg": 18
+        },
+        {
+          "index": 39,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8.000000000000005,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 40,
+          "type": "arc",
+          "certifiedLength": 12.99,
+          "nativeLength": 12.985249634837777,
+          "radius": 62.00000000000001,
+          "sweepDeg": 11.999999999999966
+        },
+        {
+          "index": 41,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 7.999999999999999,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 42,
+          "type": "arc",
+          "certifiedLength": 16.96,
+          "nativeLength": 16.964600329384883,
+          "radius": 54,
+          "sweepDeg": 18
+        },
+        {
+          "index": 43,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 44,
+          "type": "arc",
+          "certifiedLength": 12.99,
+          "nativeLength": 12.98524963483783,
+          "radius": 62,
+          "sweepDeg": 12.000000000000018
+        },
+        {
+          "index": 45,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 46,
+          "type": "arc",
+          "certifiedLength": 16.96,
+          "nativeLength": 16.96460032938488,
+          "radius": 53.99999999999999,
+          "sweepDeg": 18
+        },
+        {
+          "index": 47,
+          "type": "line",
+          "certifiedLength": 8,
+          "nativeLength": 8,
+          "radius": null,
+          "sweepDeg": null
+        }
+      ],
+      "nativeArea": 10327.043370880368
+    },
+    {
+      "id": "p10",
+      "name": "10 荷叶边样板 10 凹弧",
+      "segmentCount": 10,
+      "closureError": 0,
+      "bounds": {
+        "minX": -60,
+        "minY": -57.06339097770922,
+        "maxX": 60,
+        "maxY": 57.06339097770922,
+        "width": 120,
+        "height": 114.12678195541844
+      },
+      "certifiedPerimeter": 431.37,
+      "nativePerimeter": 431.36670257271237,
+      "certifiedSegmentLengths": [
+        {
+          "index": 0,
+          "type": "arc",
+          "certifiedLength": 43.14,
+          "nativeLength": 43.136670257271234,
+          "radius": 22.99086438149609,
+          "sweepDeg": -107.50135823420125
+        },
+        {
+          "index": 1,
+          "type": "arc",
+          "certifiedLength": 43.14,
+          "nativeLength": 43.13667025727124,
+          "radius": 22.990864381496095,
+          "sweepDeg": -107.50135823420125
+        },
+        {
+          "index": 2,
+          "type": "arc",
+          "certifiedLength": 43.14,
+          "nativeLength": 43.136670257271234,
+          "radius": 22.99086438149609,
+          "sweepDeg": -107.50135823420125
+        },
+        {
+          "index": 3,
+          "type": "arc",
+          "certifiedLength": 43.14,
+          "nativeLength": 43.13667025727124,
+          "radius": 22.990864381496092,
+          "sweepDeg": -107.50135823420125
+        },
+        {
+          "index": 4,
+          "type": "arc",
+          "certifiedLength": 43.14,
+          "nativeLength": 43.13667025727121,
+          "radius": 22.990864381496078,
+          "sweepDeg": -107.50135823420125
+        },
+        {
+          "index": 5,
+          "type": "arc",
+          "certifiedLength": 43.14,
+          "nativeLength": 43.13667025727123,
+          "radius": 22.990864381496085,
+          "sweepDeg": -107.50135823420125
+        },
+        {
+          "index": 6,
+          "type": "arc",
+          "certifiedLength": 43.14,
+          "nativeLength": 43.13667025727124,
+          "radius": 22.990864381496092,
+          "sweepDeg": -107.50135823420125
+        },
+        {
+          "index": 7,
+          "type": "arc",
+          "certifiedLength": 43.14,
+          "nativeLength": 43.136670257271234,
+          "radius": 22.99086438149609,
+          "sweepDeg": -107.50135823420125
+        },
+        {
+          "index": 8,
+          "type": "arc",
+          "certifiedLength": 43.14,
+          "nativeLength": 43.13667025727124,
+          "radius": 22.990864381496092,
+          "sweepDeg": -107.50135823420125
+        },
+        {
+          "index": 9,
+          "type": "arc",
+          "certifiedLength": 43.14,
+          "nativeLength": 43.13667025727124,
+          "radius": 22.990864381496092,
+          "sweepDeg": -107.50135823420125
+        }
+      ],
+      "nativeArea": 8141.946812107027
+    },
+    {
+      "id": "pair-a",
+      "name": "对照 A：凹口矢高 1.50 mm",
+      "segmentCount": 4,
+      "closureError": 0,
+      "bounds": {
+        "minX": -40,
+        "minY": -55,
+        "maxX": 40,
+        "maxY": 55,
+        "width": 80,
+        "height": 110
+      },
+      "certifiedPerimeter": 380.07,
+      "nativePerimeter": 380.0749789189529,
+      "certifiedSegmentLengths": [
+        {
+          "index": 0,
+          "type": "line",
+          "certifiedLength": 80,
+          "nativeLength": 80,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 1,
+          "type": "line",
+          "certifiedLength": 110,
+          "nativeLength": 110,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 2,
+          "type": "arc",
+          "certifiedLength": 80.07,
+          "nativeLength": 80.07497891895291,
+          "radius": 534.0833333333335,
+          "sweepDeg": 8.59034171319402
+        },
+        {
+          "index": 3,
+          "type": "line",
+          "certifiedLength": 110,
+          "nativeLength": 110,
+          "radius": null,
+          "sweepDeg": null
+        }
+      ],
+      "nativeArea": 4480.02249548203,
+      "extras": {
+        "sagMm": 1.5,
+        "topArcRadius": 534.0833333333334
+      }
+    },
+    {
+      "id": "pair-b",
+      "name": "对照 B：凹口矢高 2.00 mm（差半刻度）",
+      "segmentCount": 4,
+      "closureError": 0,
+      "bounds": {
+        "minX": -40,
+        "minY": -55,
+        "maxX": 40,
+        "maxY": 55,
+        "width": 80,
+        "height": 110
+      },
+      "certifiedPerimeter": 380.13,
+      "nativePerimeter": 380.1332667379961,
+      "certifiedSegmentLengths": [
+        {
+          "index": 0,
+          "type": "line",
+          "certifiedLength": 80,
+          "nativeLength": 80,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 1,
+          "type": "line",
+          "certifiedLength": 110,
+          "nativeLength": 110,
+          "radius": null,
+          "sweepDeg": null
+        },
+        {
+          "index": 2,
+          "type": "arc",
+          "certifiedLength": 80.13,
+          "nativeLength": 80.13326673799612,
+          "radius": 401.00000000000006,
+          "sweepDeg": 11.449620904446979
+        },
+        {
+          "index": 3,
+          "type": "line",
+          "certifiedLength": 110,
+          "nativeLength": 110,
+          "radius": null,
+          "sweepDeg": null
+        }
+      ],
+      "nativeArea": 4506.719980968239,
+      "extras": {
+        "sagMm": 2,
+        "topArcRadius": 401
+      }
+    }
+  ]
+}

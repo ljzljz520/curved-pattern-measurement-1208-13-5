@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>弧形裁片原生纸样查看器</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">弧形裁片 · 原生纸样查看器</div>
+  <div class="perf" id="perfLine">初始化中…</div>
+</header>
+<main class="layout">
+  <aside class="sidebar">
+    <section>
+      <h2>样板（10 圆弧样板 + 半刻度对照对 + 4 万段应力）</h2>
+      <select id="pieceSelect" size="14"></select>
+      <div class="btnrow">
+        <button id="fitBtn" type="button">适配窗口</button>
+        <button id="stressBtn" type="button">4 万段应力刷新</button>
+      </div>
+      <div class="btnrow">
+        <button id="pairBtn" type="button">半刻度对照（B 落栅线）</button>
+      </div>
+    </section>
+    <section class="measure">
+      <h2>原生量测（解析几何 · 下料依据）</h2>
+      <div class="metric"><span>周长</span><b id="mPerim">—</b><em>mm</em></div>
+      <div class="metric"><span>面积</span><b id="mArea">—</b><em>mm²</em></div>
+      <div class="metric"><span>闭合误差</span><b id="mClosure">—</b><em>mm</em></div>
+      <div class="metric small"><span>签单周长 / 偏差</span><b id="mCert">—</b></div>
+      <div class="metric small"><span>积分面积参照 / 偏差</span><b id="mRefArea">—</b></div>
+      <p class="warn" id="fitWarn">屏幕拟合值不得用于出件，仅在复核面板中作对照显示。</p>
+    </section>
+    <section class="measure">
+      <h2>拾取信息</h2>
+      <div id="pickInfo" class="pickinfo">在曲线上移动或点击鼠标，解析点回原曲线。</div>
+    </section>
+  </aside>
+
+  <section class="stage">
+    <canvas id="glCanvas"></canvas>
+    <div class="hud" id="hud"></div>
+  </section>
+
+  <aside class="review">
+    <h2>复核入口</h2>
+    <div class="btnrow">
+      <button id="rerunBtn" type="button">重跑同一批原始曲线</button>
+      <button id="jumpWorstBtn" type="button">跳到误差最大弧段</button>
+    </div>
+    <div id="reviewSummary" class="summary"></div>
+    <div class="tablewrap">
+      <table id="reviewTable">
+        <thead>
+          <tr>
+            <th>#</th><th>型</th><th>原生 L</th><th>签单 L</th><th>Simpson</th>
+            <th>GL16</th><th>拟合 L</th><th>原生/Simpson</th><th>拟合偏差</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="note">面积路线同样逐段对照（Green 解析 / Simpson / GL16 / 多边形拟合），点击任一行镜头跳至该段。</p>
+  </aside>
+</main>
+<script type="module" src="src/app.js"></script>
+</body>
+</html>
