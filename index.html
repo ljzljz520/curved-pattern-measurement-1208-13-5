@@ -9,6 +9,10 @@
 <body>
 <header class="topbar">
   <div class="brand">弧形裁片 · 原生纸样查看器</div>
+  <nav class="viewtabs">
+    <button type="button" id="tabPattern" class="tab active">纸样查看</button>
+    <button type="button" id="tabAccept" class="tab">实体模板验收</button>
+  </nav>
   <div class="perf" id="perfLine">初始化中…</div>
 </header>
 <main class="layout">
@@ -65,6 +69,60 @@
     <p class="note">面积路线同样逐段对照（Green 解析 / Simpson / GL16 / 多边形拟合），点击任一行镜头跳至该段。</p>
   </aside>
 </main>
+
+<section class="layout accept-view" id="acceptView" hidden>
+  <aside class="sidebar">
+    <section>
+      <h2>登记模板（32 块）</h2>
+      <select id="acTemplateSelect" size="10"></select>
+      <h2>验收扫描</h2>
+      <select id="acScanSelect" size="12"></select>
+      <div class="btnrow">
+        <button id="acRunBtn" type="button">原生匹配 + 磨损核算</button>
+        <button id="acFitBtn" type="button">适配窗口</button>
+      </div>
+    </section>
+    <section class="measure">
+      <h2>匹配定位（原生解析）</h2>
+      <div id="acMatchInfo" class="pickinfo">选择模板与扫描后执行验收。</div>
+    </section>
+    <section class="measure">
+      <h2>图层</h2>
+      <label class="layerrow"><input type="checkbox" id="layerDesign" checked /> 原设计弧线</label>
+      <label class="layerrow"><input type="checkbox" id="layerScanOk" checked /> 合格扫描点</label>
+      <label class="layerrow"><input type="checkbox" id="layerScanOver" checked /> 超容差点（红圈）</label>
+      <label class="layerrow"><input type="checkbox" id="layerDev" checked /> 偏差连线</label>
+    </section>
+  </aside>
+
+  <section class="stage">
+    <canvas id="acCanvas"></canvas>
+    <div class="hud" id="acHud"></div>
+  </section>
+
+  <aside class="review">
+    <h2>返修单</h2>
+    <div class="btnrow">
+      <button id="acJumpWorstBtn" type="button">跳到偏差最大弧线</button>
+      <button id="acSignReworkBtn" type="button">签出：可返工</button>
+      <button id="acSignRemeasureBtn" type="button">签出：待复测</button>
+    </div>
+    <div id="acSummary" class="summary"></div>
+    <div class="tablewrap">
+      <table id="acOrderTable">
+        <thead>
+          <tr>
+            <th>单号</th><th>弧段#</th><th>型</th><th>设计 R</th>
+            <th>最大磨损</th><th>超差</th><th>超差点</th><th>磨耗区间 t</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="note">点击返修条目直接跳到对应原设计弧线；待复测件方向不可判定，不生成可返工条目。</p>
+    <div id="acSignLog" class="signlog"></div>
+  </aside>
+</section>
 <script type="module" src="src/app.js"></script>
 </body>
 </html>

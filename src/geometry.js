@@ -145,9 +145,13 @@ export function distanceToSegment(p, seg) {
     const q = linePoint(seg, t);
     return { dist: dist(p, q), t, point: q };
   }
-  // 圆弧：先按角度最近，再把参数夹回扫角区间
+  // 圆弧：把点的极角卷绕到弧的有向扫角区间，再夹回 [0,1]；
+  // 大弧（>180°）必须沿扫角方向卷绕，否则弧中点会被误夹到端点
   const a = Math.atan2(p.y - seg.cy, p.x - seg.cx);
-  const tRaw = angDiff(a, seg.a0) / seg.sweep;
+  let d = (a - seg.a0) % TAU;
+  if (d < 0) d += TAU;
+  if (seg.sweep < 0) d = TAU - d;
+  const tRaw = d / Math.abs(seg.sweep);
   const t = clamp01(tRaw);
   const q = arcPoint(seg, t);
   return { dist: dist(p, q), t, point: q };

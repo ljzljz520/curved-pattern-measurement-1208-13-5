@@ -6,7 +6,7 @@
   "description": "弧形裁片原生纸样查看器：解析几何量测 + WebGL 显示 + 双 Worker 并发细分",
   "scripts": {
     "manifest": "node scripts/generate-manifest.mjs > data/manifest.json",
-    "test": "node test/precision.test.mjs && node test/picking.test.mjs && node test/pair.test.mjs && node test/smoke.test.mjs && node test/performance.test.mjs",
+    "test": "node test/precision.test.mjs && node test/picking.test.mjs && node test/pair.test.mjs && node test/smoke.test.mjs && node test/acceptance.test.mjs && node test/performance.test.mjs && node test/acceptance-performance.test.mjs",
     "serve": "node scripts/serve.mjs"
   }
 }

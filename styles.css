@@ -90,3 +90,19 @@ tr.selected { outline: 1px solid var(--accent); }
 .pill { display: inline-block; padding: 1px 6px; border-radius: 10px; font-size: 10px; }
 .pill.arc { background: rgba(78,161,255,.2); color: var(--accent); }
 .pill.line { background: rgba(142,160,189,.2); color: var(--muted); }
+
+.viewtabs { display: flex; gap: 6px; }
+.tab {
+  background: transparent; border: 1px solid var(--line);
+  color: var(--muted); border-radius: 6px; padding: 5px 14px;
+}
+.tab.active { background: var(--panel2); color: var(--text); border-color: var(--accent); }
+.accept-view[hidden] { display: none; }
+.layerrow { display: flex; align-items: center; gap: 6px; padding: 3px 0; color: var(--muted); }
+.layerrow input { accent-color: var(--accent); }
+.signlog { margin-top: 10px; font-size: 11px; max-height: 30%; overflow: auto; }
+.signlog div { padding: 4px 6px; border-radius: 5px; margin-bottom: 4px; }
+.sign-ok { background: rgba(61,220,151,.14); color: var(--good); }
+.sign-bad { background: rgba(255,107,107,.14); color: var(--bad); }
+#acOrderTable td:nth-child(2) { font-weight: 600; }
+

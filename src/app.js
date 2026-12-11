@@ -33,8 +33,32 @@ class App {
     this.snapLine = null;
     this.lastRefreshMs = null;
     this.bindUI();
+    this.bindViewTabs();
     this.loadManifest().then(() => this.loadPiece(this.pieces[0].id));
     this.startRenderLoop();
+  }
+
+  bindViewTabs() {
+    const mainView = document.querySelector('main.layout');
+    const acceptView = document.getElementById('acceptView');
+    const tabPattern = document.getElementById('tabPattern');
+    const tabAccept = document.getElementById('tabAccept');
+    tabPattern.addEventListener('click', () => {
+      mainView.hidden = false;
+      acceptView.hidden = true;
+      tabPattern.classList.add('active');
+      tabAccept.classList.remove('active');
+    });
+    tabAccept.addEventListener('click', async () => {
+      mainView.hidden = true;
+      acceptView.hidden = false;
+      tabAccept.classList.add('active');
+      tabPattern.classList.remove('active');
+      if (!this.acceptApp) {
+        const { AcceptanceApp } = await import('./acceptance/acceptance-app.js');
+        this.acceptApp = new AcceptanceApp();
+      }
+    });
   }
 
   async loadManifest() {
